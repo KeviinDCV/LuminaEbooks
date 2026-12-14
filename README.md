@@ -1,20 +1,12 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Lumina Ebooks
 
-# Run and deploy your AI Studio app
+Choose a topic, generate an ebook and read it in your browser. Lumina Ebooks is built with React, TypeScript and Vite.
 
-This contains everything you need to run your app locally.
+## Run locally
 
-View your app in AI Studio: https://ai.studio/apps/drive/13Sq9vUMc0F4qoWxqheEvoiLZ6z-E-VZg
+Install Node.js and npm, then follow these steps from the project directory.
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. Install dependencies with `npm install`.
+2. Create a `.env.local` file in the project root and set `GEMINI_API_KEY` to your API key. Keep this file out of version control.
+3. Start the development server with `npm run dev`.
+4. Open [localhost:3000](http://localhost:3000) in your browser.
